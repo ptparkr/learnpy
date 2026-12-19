@@ -2,4 +2,4 @@ Libraries:
 import library_name
 
 Libs:
-1. random
+1. random: computer_choice = random.choice(options)

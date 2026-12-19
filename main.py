@@ -1,2 +1,4 @@
-player_choice = "rocklee"
-print(player_choice)
+def get_choice():
+    player_choice = "rock"
+    computer_choice = "paper"
+    return player_choice

@@ -1,6 +1,8 @@
-# Dictonaries 
-dict = {"name": "bob", "color": "blue"}
-name = dict["name"]
+# Dictonaries and Lists
 
-# Lists
-food = ["pizza", "carrots", "eggs"]
+```python
+dict = {"name": "bob", "color": "blue"}
+name = dict["name"] #Takes the bob from dict and stores in name 
+
+food = ["pizza", "carrots", "eggs"] #List of foods
+```

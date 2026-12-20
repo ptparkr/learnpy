@@ -80,3 +80,17 @@ print(list)
 ```
 
 ## Tuples
+
+```python
+names = ("Robert", "Downey", "Jr.")
+print(names[0]) # Robert
+print(names.index("Jr.")) # 2
+print(sorted(names))
+```
+
+## Dictionaries
+
+```python
+stud = { "name": "Victor", "age": 16 }
+print(stud["age"])
+```

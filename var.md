@@ -94,3 +94,32 @@ print(sorted(names))
 stud = { "name": "Victor", "age": 16 }
 print(stud["age"])
 ```
+
+```python
+stud = { "name": "Victor", "age": 16 }
+print(stud.get("school", "Midtown High School")) # Prints Midtown High School   
+print(stud.popitem())
+print(list(stud.keys())) # name
+print(stud.values()) # Victor
+print(list(stud.items())) # name, Victor
+stud["age"] = 17
+print(stud)
+```
+
+## Sets
+
+```python
+names = {"Robert", "Downey"}
+set2 = {"Downey", "Jr."}
+intersect = names & set2
+mod = names | set2
+diff = names - set2
+superset = names > set2
+subset = names < set2
+print(names)
+print(intersect)
+print(mod)
+print(diff)
+print(superset)
+print(subset)
+```

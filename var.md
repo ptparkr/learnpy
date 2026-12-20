@@ -62,3 +62,21 @@ print(list(State)) # Lists all values
 print(len(State)) # Prints length of the enum
 print(State(1).value) # Prints On = 1
 ```
+
+## Lists
+
+```python
+list = ["first name", "age"]
+print(list[0])
+list.extend(['occupation'])
+print(list)
+list.remove('age')
+print(list)
+print(list.pop())
+list.insert(1, "last name")
+list.sort(key=str.lower) # sorts regardless of uppercase/lowercase
+sorted(list, key=str.lower)
+print(list)
+```
+
+## Tuples

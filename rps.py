@@ -14,20 +14,22 @@ def check_win(player, computer):
         return "It's a tie!"    
     if player == "rock":
         if computer == "scissors":
-            return "You win!"
+            return "Rock smashes scissors! You win!"
         else:
-            return "You lose!"
+            return "Paper covers rock! You lose."
     elif player == "paper":
         if computer == "rock":
-            return "You win!"
+            return "Paper covers rock! You win!"
         else:
-            return "You lose!"
+            return "Scissors cuts paper! You lose."
     elif player == "scissors":
         if computer == "paper":
-            return "You win!"
+            return "Scissors cuts paper! You win!"
         else:
-            return "You lose!"
+            return "Rock smashes scissors! You lose!"
 
 choices = get_choice()
 result = check_win(choices["player"], choices["computer"])
 print(result)
+print("Thanks for playing!")
+print("")

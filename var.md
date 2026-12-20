@@ -9,7 +9,10 @@ player_name = "Vedhan"
 ## Print Variable
 
 ```python
+player_name = "ptparkr"
 print(player_name)
+print(type(player_name)) # Returns the datatype of the variable
+print(isinstance(player_name, str)) # Checks whether player_name is a string or not : Returns True or False
 ```
 
 ## Concatenate Variable and String Output

@@ -25,6 +25,7 @@ player_name = "Vedhan"
 player_name = "ptparkr"
 print(player_name)
 print(type(player_name)) # Returns the datatype of the variable
+print(len(player_name)) # Returns length of the string
 print(isinstance(player_name, str)) # Checks whether player_name is a string or not : Returns True or False
 ```
 
@@ -47,4 +48,17 @@ name = "Beau"
 print("au" in name) # Returns True or False
 name[0] #B
 name[1:3] #ea
+```
+
+## Enumerations
+
+```python
+from enum import Enum
+class State(Enum)
+    Off = 0
+    On = 1
+
+print(list(State)) # Lists all values
+print(len(State)) # Prints length of the enum
+print(State(1).value) # Prints On = 1
 ```

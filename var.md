@@ -35,3 +35,16 @@ print(f"Jim is {age} years old.")
 ```
 
 `string.strip().lower()` removes blank spaces and converts the string to lowercase.
+`title()` prints in title case
+`isalnum()` checks whether the string is alphabet or a numerical
+`isdecimal()` checks for a numerical
+`str()` converts the given datatype into string
+
+`is` and `in` are special keywords to operate with
+
+```python
+name = "Beau"
+print("au" in name) # Returns True or False
+name[0] #B
+name[1:3] #ea
+```

@@ -28,8 +28,13 @@ def check_win(player, computer):
         else:
             return "Rock smashes scissors! You lose!"
 
-choices = get_choice()
-result = check_win(choices["player"], choices["computer"])
-print(result)
+while True:
+    choices = get_choice()
+    result = check_win(choices["player"], choices["computer"])
+    print(result)
+    play_again = input("Would you like to play again? (yes/no): ")
+    if play_again.strip().lower() == "no":
+        break
+
 print("Thanks for playing!")
 print("")

@@ -141,3 +141,40 @@ def hello():
 
 hello()
 ```
+
+## Docstrings + Annotations
+
+```python
+def add(a=0, b=0):
+    """
+    This function adds two numbers a and b and prints them.
+    
+    Parameters:
+    a (int): The first number.
+    b (int): The second number.
+    """
+    sum:int = int(a) + int(b)
+    print(f"Sum: {sum}")
+
+add(input("Enter first number: "), input("Enter second number: "))
+print(help(add))
+```
+
+## Exceptions
+
+```python
+try: 
+    # Code that may raise an exception
+    result = 10 / 0  # This will raise a ZeroDivisionError
+except ZeroDivisionError as error:
+    print(f"Error: {error}")
+    print("Cannot divide by 0, dividing the same by 1 instead.")
+    result = 10 / 1
+    print(result)
+else:
+    result += 1 
+    pass
+finally:
+    final = result
+    pass
+```

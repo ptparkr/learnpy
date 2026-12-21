@@ -166,3 +166,6 @@ class Game:
                 print("It's a tie!")
             return True
         return False
+
+g = Game()
+g.play()

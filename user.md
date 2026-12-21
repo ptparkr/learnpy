@@ -1,8 +1,44 @@
-# Dictonaries and Lists
+# User-Defined
+
+## Dictonaries and Lists
 
 ```python
 dict = {"name": "bob", "color": "blue"}
 name = dict["name"] #Takes the bob from dict and stores in name 
 
 food = ["pizza", "carrots", "eggs"] #List of foods
+food1 = random.choice(food) # pizza or carrots or eggs  
+
+items = [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+
+i = 0
+while i<len(items):
+    print(items[i]) # 1 - 10
+    print(id(items[i])) # 140736611119912 - 140736611120200
+    i += 1
+```
+
+## Classes
+
+```python
+class Dog:
+    def __init__ ( self, name, age ):
+        self.name = name
+        self.age = age
+
+    def bark(self):
+        return "Woof!"
+
+roger = Dog("Roger", 5)
+print(roger.bark())  # Output: Woof!
+print(roger.name)  # Output: Roger
+print(roger.age)   # Output: 5  
+```
+
+## Constructors
+
+```python
+def __init__(self, name, age)
+    self.name=name
+    self.age=age
 ```

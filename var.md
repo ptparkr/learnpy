@@ -29,6 +29,14 @@ print(len(player_name)) # Returns length of the string
 print(isinstance(player_name, str)) # Checks whether player_name is a string or not : Returns True or False
 ```
 
+```python
+age = 16
+
+print(age.real)
+print(age.imag)
+print(age.bit_length())
+```
+
 ### Concatenate Variable and String Output
 
 ```python

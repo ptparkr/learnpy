@@ -95,3 +95,20 @@ mul = lambda a, b : a * b
 print(no(2))
 print(mul(24,24))
 ```
+
+## map() & filter() functions in Python
+
+```python
+import math
+
+def sq(a):
+    return math.pow(a, 2)
+
+numbers = [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+result = map(sq, numbers)
+print(list(result))
+
+result = filter(lambda a: a%2==0, numbers)  
+print(list(result))
+```

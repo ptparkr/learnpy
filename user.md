@@ -124,3 +124,20 @@ list.append(("Snack", 250))
 sum = reduce(lambda x, y: x + y[1], list, 0) # total, item, accumulation starts at 0
 print(f"Sum of all expenses: {sum}")
 ```
+
+## Decorators
+
+```python
+def logtime(func):
+    def wrapper():
+        print("before")
+        val = func()
+        print("after")
+        return val
+    return wrapper
+@logtime
+def hello():
+    print("Hello, World!")
+
+hello()
+```

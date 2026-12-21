@@ -105,6 +105,7 @@ class Game:
             if self.check_winner(player_hand, dealer_hand):
                 continue
 
+            choice = ""
             while player_hand.get_value() < 21 and choice not in ["s", "stand"]:
                 choice = input("Would you like to hit or stand? (h/s): ").lower()
                 print()

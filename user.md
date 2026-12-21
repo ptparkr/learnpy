@@ -64,3 +64,25 @@ def __init__(self, name, age)
     self.name=name
     self.age=age
 ```
+
+## Accepting Arguments
+
+```python
+import sys
+name = sys.argv[1]
+print("Hello "+ name)
+```
+
+```python
+import argparse
+
+parser = argparse.ArgumentParser(
+    description= 'This program prints name of my dogs'
+)
+
+parser.add_argument('-c', '--color', metavar='color', required=True, choices={'red', 'yellow'}, help='the color to search for ')
+
+args = parser.parse_args()
+
+print(args.color)
+```

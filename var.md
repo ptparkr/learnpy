@@ -16,7 +16,7 @@ set for sets
 ### Variable Name = Value
 
 ```python
-player_name = "Vedhan"
+nonlocal player_name = "Vedhan" # Declaring a nonlocal variable
 ```
 
 ### Print Variable

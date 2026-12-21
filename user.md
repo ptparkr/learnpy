@@ -112,3 +112,15 @@ print(list(result))
 result = filter(lambda a: a%2==0, numbers)  
 print(list(result))
 ```
+
+## reduce() functions in Python
+
+```python
+# reduce()
+from functools import reduce
+list = [ ("Dinner", 100), ("Lunch", 200), ("Breakfast", 150) ]
+list.append(("Snack", 250))
+
+sum = reduce(lambda x, y: x + y[1], list, 0) # total, item, accumulation starts at 0
+print(f"Sum of all expenses: {sum}")
+```

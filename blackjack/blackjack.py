@@ -102,6 +102,42 @@ class Game:
             player_hand.display()
             dealer_hand.display()
 
+            if self.check_winner(player_hand, dealer_hand):
+                continue
+
+            while player_hand.get_value() < 21 and choice not in ["s", "stand"]:
+                choice = input("Would you like to hit or stand? (h/s): ").lower()
+                print()
+                while choice not in ["h", "hit", "s", "stand"]:
+                    choice = input("Invalid input. Please enter 'h' to hit or 's' to stand: ").lower()
+                    print()
+                if choice in ["h", "hit"]:
+                    player_hand.add_card(deck.deal(1))
+                    player_hand.display()
+
+            if self.check_winner(player_hand, dealer_hand):
+                            continue
+
+            player_value = player_hand.get_value()
+            dealer_value = dealer_hand.get_value()
+
+            while dealer_value < 17:
+                dealer_hand.add_card(deck.deal(1))
+                dealer_value = dealer_hand.get_value()
+
+            dealer_hand.display(show_all_dealer_cards=True)
+
+            if self.check_winner(player_hand, dealer_hand):
+                                        continue
+
+            print("Final Results:")
+            print(f"Your hand value: {player_value}")
+            print(f"Dealer's hand value: {dealer_value}")
+
+            self.check_winner(player_hand, dealer_hand, gameover=True)
+        
+        print("\nThanks for playing!")
+
     def check_winner(self, player_hand, dealer_hand, gameover=False):
         if not gameover:
             player_value = player_hand.get_value()

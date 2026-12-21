@@ -7,6 +7,13 @@ for suit in suits:
     for rank in ranks:
         cards.append([suit, rank])
 
-random.shuffle(cards)
-card = cards.pop()
-print(card)
+def shuffle():
+    random.shuffle(cards)
+
+def deal(number):
+    cards_dealt = []
+    for x in range(number):
+        cards_dealt.append(cards.pop())
+    return cards_dealt
+
+shuffle()

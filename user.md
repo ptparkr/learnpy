@@ -18,6 +18,14 @@ while i<len(items):
     i += 1
 ```
 
+## List Compression
+
+```python
+numbers = [ 1, 2, 3, 4, 5]
+numbers_power_2= [a**2 for a in numbers]
+print(numbers_power_2)
+```
+
 ## Classes
 
 ```python

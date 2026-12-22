@@ -1,17 +1,17 @@
 # Files
 
 f = open('text.txt', 'r')
-contents = f.read()
-print(contents)
+size_to_read = 1000
+contents = f.read(size_to_read)
+while len(contents) > 0:
+    print(contents)
+    contents = f.read(size_to_read)
+
 f.close()
 
-with open('text.txt', 'w+') as f:  
-    f.write("Who's the hero?")
-    print(f.name)
-    print(f.mode)
-
-print(f.closed)
-
-with open ('text.txt', 'r') as fi:
-    for line in fi:
-        print(line, end=' ')  
+fi = open('text.txt', 'w+')
+fi.write("Who is Gojo Satarou?")
+summa = "Who is Gojo Satarou?"
+fi.seek(len(summa))
+fi.write(" I am the houroured one!")
+fi.close()

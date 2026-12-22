@@ -6,7 +6,7 @@
 # Files
 
 f = open('text.txt', 'r')
-contents = f.read()
+contents = f.read(100) # reads first 100 characters
 print(contents)
 f.close()
 
